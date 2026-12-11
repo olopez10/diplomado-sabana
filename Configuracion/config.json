@@ -9,7 +9,7 @@
     "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "chunk_size": 300,
     "chunk_overlap": 50,
-    "k": 3
+    "k": 1
   },
   "agentes": {
     "agente_a": {
