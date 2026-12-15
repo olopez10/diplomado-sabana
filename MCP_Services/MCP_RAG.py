@@ -20,7 +20,6 @@ base_vectorial = Chroma(collection_name=rag['coleccion'], embedding_function=emb
                         persist_directory=str(BASE / rag['ruta_base_vectorial']))
 mcp = MCPServer('RAG')
 
-
 def indexar():
     # TODO: cargar rag['ruta_documento'], dividir con chunk_size y chunk_overlap.
     # TODO: generar IDs estables y guardar los fragmentos en base_vectorial.
